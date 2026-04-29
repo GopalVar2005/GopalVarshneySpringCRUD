@@ -1,0 +1,247 @@
+/* ===== Tri-color lemon palette =====
+   #fffef5  — warm white (background)
+   #fef9c3  — soft lemon (cards, accents)
+   #1a1a1a  — near black (text)
+   ================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fffef5;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+/* ===== Wrapper ===== */
+.wrapper {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 36px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  color: #1a1a1a;
+}
+
+/* ===== Side-by-side layout ===== */
+.main-layout {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.left-panel {
+  flex: 0 0 340px;
+  position: sticky;
+  top: 32px;
+}
+
+.right-panel {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ===== Form ===== */
+.form-section {
+  background: #fef9c3;
+  padding: 28px;
+  border-radius: 14px;
+}
+
+.form-section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-section label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #555;
+  margin-top: 8px;
+}
+
+.form-section input {
+  padding: 10px 12px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  background: #fffef5;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  transition: box-shadow 0.15s;
+}
+
+.form-section input::placeholder {
+  color: #aaa;
+}
+
+.form-section input:focus {
+  box-shadow: 0 0 0 2px #e0d97c;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.form-buttons button {
+  padding: 9px 20px;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.form-buttons button:hover {
+  opacity: 0.8;
+}
+
+.form-buttons button[type="submit"] {
+  background: #1a1a1a;
+  color: #fffef5;
+}
+
+.btn-cancel {
+  background: #e8e4c9;
+  color: #1a1a1a;
+}
+
+/* ===== Student List ===== */
+.list-section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.student-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.student-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fef9c3;
+  padding: 16px 20px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.student-card:hover {
+  background: #fdf4a8;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card-name {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.card-detail {
+  font-size: 13px;
+  color: #666;
+}
+
+.card-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 5px 14px;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-edit:hover,
+.btn-delete:hover {
+  opacity: 0.75;
+}
+
+.btn-edit {
+  background: #1a1a1a;
+  color: #fffef5;
+}
+
+.btn-delete {
+  background: #e8e4c9;
+  color: #1a1a1a;
+}
+
+/* ===== Empty ===== */
+.empty-msg {
+  color: #999;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+/* ===== Alerts ===== */
+.alert {
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.alert-success {
+  background: #ecfccb;
+  color: #365314;
+}
+
+.alert-error {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 720px) {
+  .main-layout {
+    flex-direction: column;
+  }
+  .left-panel {
+    flex: none;
+    width: 100%;
+    position: static;
+  }
+}
