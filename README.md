@@ -97,7 +97,7 @@ Database connection is configured in `src/main/resources/application.properties`
 
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/student_db
-spring.datasource.username=gopal
-spring.datasource.password=password
+spring.datasource.username=your_username
+spring.datasource.password=your_password
 spring.datasource.driver-class-name=org.postgresql.Driver
 ```
